@@ -183,7 +183,7 @@ cd Amazon-Review-Sentiment-Analaysis
 ### Step 3: Install Required Libraries
 
 ```bash
-pip install pandas numpy scikit-learn streamlit joblib openpyxl
+pip install -r requirements.txt
 ```
 
 ### Step 4: Run the Streamlit Application
